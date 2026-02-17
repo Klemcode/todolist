@@ -1,0 +1,35 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+
+    padding: 10px;
+
+}
+
+#addBtn{
+    background-color: blue;
+    color: white;
+    margin: 10px;
+    width: 70px;
+    height: 25px;
+    border-radius: 8px;
+
+}
+
+.containerr{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    
+}
+
+body{
+justify-content: center;
+justify-items: center;
+
+
+}
